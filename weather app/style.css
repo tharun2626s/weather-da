@@ -1,0 +1,354 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(-45deg,#3b82f6,#06b6d4,#8b5cf6,#2563eb);
+    background-size:400% 400%;
+    animation:bgAnimation 15s ease infinite;
+}
+
+/* Animated Background */
+@keyframes bgAnimation{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Glass Card */
+.container{
+    width:430px;
+    max-width:95%;
+    padding:30px;
+    border-radius:25px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.2);
+    box-shadow:0 20px 45px rgba(0,0,0,.3);
+    color:white;
+    animation:fadeIn .8s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.container h1{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:25px;
+    font-weight:700;
+}
+
+/* Search */
+
+.search-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.search-box input{
+    flex:1;
+    padding:14px 18px;
+    border:none;
+    outline:none;
+    border-radius:15px;
+    font-size:16px;
+    background:rgba(255,255,255,.2);
+    color:white;
+}
+
+.search-box input::placeholder{
+    color:#eee;
+}
+
+.search-box button{
+    width:55px;
+    border:none;
+    border-radius:15px;
+    background:white;
+    color:#2196f3;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.search-box button:hover{
+    transform:scale(1.08);
+    background:#2196f3;
+    color:white;
+}
+
+/* Weather Card */
+
+.weather-card{
+    text-align:center;
+}
+
+/* City */
+
+.top h2{
+    font-size:32px;
+    font-weight:600;
+}
+
+.top p{
+    opacity:.9;
+    margin-top:5px;
+}
+
+/* Icon */
+
+.main img{
+    width:150px;
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+.main h1{
+
+    font-size:65px;
+    margin-top:5px;
+    font-weight:700;
+
+}
+
+.main h3{
+
+    text-transform:capitalize;
+    margin-top:8px;
+    font-size:24px;
+    font-weight:500;
+
+}
+
+.main p{
+
+    margin-top:8px;
+    font-size:18px;
+
+}
+
+/* Grid */
+
+.grid{
+
+    margin-top:30px;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+}
+
+/* Info Cards */
+
+.box{
+
+    background:rgba(255,255,255,.15);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:18px;
+
+    padding:18px;
+
+    transition:.4s;
+
+}
+
+.box:hover{
+
+    transform:translateY(-8px) scale(1.05);
+
+    background:rgba(255,255,255,.25);
+
+}
+
+.box i{
+
+    font-size:28px;
+
+    margin-bottom:10px;
+
+    color:#ffe082;
+
+}
+
+.box h4{
+
+    font-size:15px;
+
+    margin-bottom:8px;
+
+}
+
+.box p{
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ffffff66;
+
+    border-radius:20px;
+
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+.container{
+
+    width:95%;
+    padding:20px;
+
+}
+
+.main h1{
+
+    font-size:50px;
+
+}
+
+.grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.search-box{
+
+    flex-wrap:wrap;
+
+}
+
+.search-box button{
+
+    flex:1;
+
+}
+
+}
+
+/* Loading Animation */
+
+.loader{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    border:6px solid rgba(255,255,255,.3);
+
+    border-top:6px solid white;
+
+    margin:30px auto;
+
+    animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* Fade Effect */
+
+.weather-card{
+
+    animation:slideUp .8s;
+
+}
+
+@keyframes slideUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Footer */
+
+.footer{
+
+    margin-top:20px;
+
+    text-align:center;
+
+    font-size:13px;
+
+    opacity:.8;
+
+}

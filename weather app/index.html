@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Advanced Weather App</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<h1>🌦 Weather Forecast</h1>
+
+<div class="search-box">
+
+<input
+type="text"
+id="city"
+placeholder="Search City..."
+onkeypress="if(event.key==='Enter') getWeather()">
+
+<button onclick="getWeather()">
+<i class="fa-solid fa-magnifying-glass"></i>
+</button>
+
+<button onclick="getLocationWeather()">
+<i class="fa-solid fa-location-crosshairs"></i>
+</button>
+
+</div>
+
+<div class="weather-card">
+
+<div class="top">
+
+<h2 id="cityName">City</h2>
+
+<p id="country">Country</p>
+
+<p id="date"></p>
+
+</div>
+
+<div class="main">
+
+<img id="icon"
+src=""
+alt="Weather Icon">
+
+<h1 id="temp">--°C</h1>
+
+<h3 id="condition">Weather</h3>
+
+<p id="feelsLike"></p>
+
+</div>
+
+<div class="grid">
+
+<div class="box">
+<i class="fa-solid fa-droplet"></i>
+<h4>Humidity</h4>
+<p id="humidity">0%</p>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-wind"></i>
+<h4>Wind</h4>
+<p id="wind">0 km/h</p>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-gauge-high"></i>
+<h4>Pressure</h4>
+<p id="pressure">0 hPa</p>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-eye"></i>
+<h4>Visibility</h4>
+<p id="visibility">0 km</p>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-sun"></i>
+<h4>Sunrise</h4>
+<p id="sunrise">--</p>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-moon"></i>
+<h4>Sunset</h4>
+<p id="sunset">--</p>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-compass"></i>
+<h4>Wind Direction</h4>
+<p id="direction">--</p>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-clock"></i>
+<h4>Updated</h4>
+<p id="updated">--</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
